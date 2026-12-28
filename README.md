@@ -11,10 +11,10 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PhilTech-Hub&theme=tokyonight" alt="GitHub profile overview" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Philemon-Victor&theme=tokyonight" alt="GitHub profile overview" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PhilTech-Hub&theme=tokyonight" alt="Repositories per language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PhilTech-Hub&theme=tokyonight" alt="Commits by language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Philemon-Victor&theme=tokyonight" alt="Repositories per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Philemon-Victor&theme=tokyonight" alt="Commits by language" />
 
 </div>
 
@@ -24,9 +24,9 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=PhilTech-Hub&theme=tokyonight&hide_border=true" alt="Commit streak" />
+<img src="https://streak-stats.demolab.com?user=Philemon-Victor&theme=tokyonight&hide_border=true" alt="Commit streak" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=PhilTech-Hub&theme=tokyonight&utcOffset=3" alt="Productive time of day" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Philemon-Victor&theme=tokyonight&utcOffset=3" alt="Productive time of day" />
 
 </div>
 
@@ -36,7 +36,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PhilTech-Hub&theme=tokyo-night&hide_border=true&radius=8" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Philemon-Victor&theme=tokyo-night&hide_border=true&radius=8" alt="Contribution activity graph" />
 
 </div>
 
@@ -46,7 +46,7 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=PhilTech-Hub&label=Profile+Views&color=1e90ff&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Philemon-Victor&label=Profile+Views&color=1e90ff&style=for-the-badge" alt="Profile views" />
 
 ⭐ **Explore my repositories to see more of my work.**
 
