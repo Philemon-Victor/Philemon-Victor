@@ -1,6 +1,6 @@
 <!-- ===================== HERO ===================== -->
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=30&duration=5000&pause=1500&color=1E90FF&center=true&vCenter=true&repeat=true&width=800&lines=Hi+there!+👋+Welcome+to+My+GitHub+Platform;I'm+Eng.+Philemon+Victor,+an+AI,+Full-Stack+%26;Data+Analytics+Developer+with+Expertise+in+crafting,;Intelligent,+Data-driven+applications...&glowColor=1E90FF&shadowColor=000000&shadowSize=1.5)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=24&duration=3000&pause=1000&color=1E90FF&center=true&vCenter=true&width=800&lines=Hi+there!+👋+Welcome+to+my+GitHub;I'm+Eng.+Philemon+Victor;AI%2C+Full-Stack+%26+Data+Analytics+Developer;Building+intelligent%2C+data-driven+applications)](https://git.io/typing-svg)
 
 
 ---
