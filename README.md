@@ -36,7 +36,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Philemon-Victor&theme=tokyo-night&hide_border=true&radius=8" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Philemon-Victor&theme=tokyo-night&hide_border=true&radius=7" alt="Contribution activity graph" />
 
 </div>
 
