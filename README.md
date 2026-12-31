@@ -48,6 +48,6 @@
 
 <img src="https://komarev.com/ghpvc/?username=Philemon-Victor&label=Profile+Views&color=1e90ff&style=for-the-badge" alt="Profile views" />
 
-⭐ **Explore my repositories to see more of my work . . .**
+⭐ **Explore my repositories to see more of my work . . . ** 🔥
 
 </div>
